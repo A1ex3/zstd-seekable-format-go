@@ -16,7 +16,7 @@ jobs:
           go-version: '1.25'
           check-latest: true
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9.3.0
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           version: latest
           working-directory: ./pkg
